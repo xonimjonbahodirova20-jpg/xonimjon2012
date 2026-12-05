@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgoritm"/>
+        <attribute name="authors" value="Xonimjon"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-04 09:41:47 PM"/>
+        <attribute name="created" value="WG9uaW1qb247REVTS1RPUC1BSEUyQTZWOzIwMjYtMTItMDQ7MDg6NDI6NDcgUE07MzE4MA=="/>
+        <attribute name="edited" value="WG9uaW1qb247REVTS1RPUC1BSEUyQTZWOzIwMjYtMTItMDQ7MDk6NDE6NDcgUE07MzszMjkw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="yil, joriy, yosh" type="Integer" array="False" size=""/>
+            <assign variable="joriy" expression="2026"/>
+            <output expression="&quot;tugilgan yilingiz&quot;" newline="True"/>
+            <input variable="yil"/>
+            <assign variable="yosh" expression="joriy -yil"/>
+            <output expression="&quot;siz&quot; &amp; yosh &amp; &quot; yoshdasiz&quot;" newline="True"/>
+            <if expression="yosh &lt; 100">
+                <then>
+                    <output expression="&quot;100 ga &quot; &amp; (100-yosh) &amp; &quot;yil qoldi&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;siz kattasiz&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
