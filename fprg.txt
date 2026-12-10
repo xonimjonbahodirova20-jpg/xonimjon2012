@@ -1,0 +1,11 @@
+Foizni chiqarish algoritmi:
+
+1. Qism va jami sonlarini kiriting.
+2. Foizni hisoblang:
+   foiz = qism / jami * 100
+3. Natijani ekranga chiqaring.
+
+Misol:
+Qism = 25
+Jami = 200
+Foiz = 25 / 200 * 100 = 1
