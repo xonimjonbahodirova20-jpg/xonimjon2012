@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ball"/>
+        <attribute name="authors" value="Xonimjon"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 09:17:25 PM"/>
+        <attribute name="created" value="WG9uaW1qb247REVTS1RPUC1BSEUyQTZWOzIwMjYtMTItMTE7MDg6MTE6NTggUE07MzE3Ng=="/>
+        <attribute name="edited" value="WG9uaW1qb247REVTS1RPUC1BSEUyQTZWOzIwMjYtMTItMTE7MDk6MTc6MjUgUE07MTszMjg1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="daqiqa, soat, soniya" type="Integer" array="False" size=""/>
+            <output expression="&quot;Daqiqani kiriting:&quot;" newline="True"/>
+            <input variable="daqiqa"/>
+            <assign variable="soat" expression="int(daqiqa / 60)"/>
+            <assign variable="daqiqa" expression="daqiqa % 60"/>
+            <output expression="soat &amp; &quot; - soat &quot; &amp; daqiqa &amp; &quot; - daqiqa &quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
